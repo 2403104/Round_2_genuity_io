@@ -1,0 +1,37 @@
+{
+  "G1": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides"
+  ],
+  "G2": [
+    "volatile acidity",
+    "citric acid",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "pH"
+  ],
+  "G3": [
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates"
+  ],
+  "G4": [
+    "sulphates",
+    "alcohol",
+    "quality",
+    "density"
+  ],
+  "G5": [
+    "fixed acidity",
+    "residual sugar",
+    "chlorides",
+    "pH",
+    "alcohol",
+    "quality"
+  ]
+}
